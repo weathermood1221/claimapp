@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --pink-50: #FFF0F3;
+  --pink-100: #FFE0E6;
+  --pink-200: #FFB6C1;
+  --pink-300: #FF9AAF;
+  --pink-400: #FF7A93;
+  --pink-500: #FF5A78;
+  --pink-600: #E8345A;
+  --warm-50: #FFFBFC;
+  --warm-100: #FDF2F4;
+  --warm-700: #4A3540;
+  --warm-900: #2D1F26;
+}
+
+@theme inline {
+  --color-pink-50: var(--pink-50);
+  --color-pink-100: var(--pink-100);
+  --color-pink-200: var(--pink-200);
+  --color-pink-300: var(--pink-300);
+  --color-pink-400: var(--pink-400);
+  --color-pink-500: var(--pink-500);
+  --color-pink-600: var(--pink-600);
+  --color-warm-50: var(--warm-50);
+  --color-warm-100: var(--warm-100);
+  --color-warm-700: var(--warm-700);
+  --color-warm-900: var(--warm-900);
+  --font-sans: var(--font-geist-sans);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--pink-50);
+  color: var(--warm-700);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.6;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--pink-200);
+  border-radius: 4px;
+}
+
+/* Safe area padding for iPhone */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}

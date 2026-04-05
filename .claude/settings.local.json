@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(node -e \"const fs=require\\(''fs''\\);fs.writeFileSync\\(''C:/Users/User/.claude/plans/harmonic-waddling-melody-agent-a51e4d94f7a8bedee.md'',''placeholder''\\);console.log\\(''ok''\\)\")",
+      "Bash(node -e \":*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --src-dir --eslint --use-npm --no-turbopack --no-import-alias)",
+      "Read(//c/Users/User/**)",
+      "Bash(npx create-next-app@latest claimapp-temp --typescript --tailwind --app --src-dir --eslint --use-npm --no-turbopack --no-import-alias)",
+      "Bash(rm -rf /c/Users/User/Claimapp/AGENTS.md /c/Users/User/Claimapp/CLAUDE.md /c/Users/User/Claimapp/README.md /c/Users/User/Claimapp/eslint.config.mjs /c/Users/User/Claimapp/next-env.d.ts /c/Users/User/Claimapp/next.config.ts /c/Users/User/Claimapp/node_modules /c/Users/User/Claimapp/package-lock.json /c/Users/User/Claimapp/package.json /c/Users/User/Claimapp/postcss.config.mjs /c/Users/User/Claimapp/tsconfig.json)",
+      "Bash(npx create-next-app@latest claimapp2 --typescript --tailwind --app --src-dir --eslint --use-npm --no-turbopack --no-import-alias)",
+      "Bash(xcopy /E /I /Y \"C:\\\\Users\\\\User\\\\claimapp2\\\\*\" \"C:\\\\Users\\\\User\\\\Claimapp\" \")",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git -C /c/Users/User/Claimapp status)",
+      "Bash(gh auth:*)",
+      "Bash(where gh:*)",
+      "Bash(where git:*)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(git add:*)"
+    ]
+  }
+}
